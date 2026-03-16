@@ -8,5 +8,7 @@ ul{
 }
 
 li{
-    margin: 10px;
+    margin:10px;
+    background:#eee;
+    padding:5px;
 }
